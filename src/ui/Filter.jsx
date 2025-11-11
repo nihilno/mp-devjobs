@@ -1,8 +1,7 @@
 import { IoIosSearch } from "react-icons/io";
 import { useJobs } from "../contexts/jobsContext";
-import FilterIcon from "./FilterIcon";
 import Button from "./Button";
-import ClearInput from "./ClearInput";
+import FilterIcon from "./FilterIcon";
 
 function Filter() {
   const { setFormIsExpanded, filters, setFilters } = useJobs();
@@ -41,9 +40,6 @@ function Filter() {
           autoComplete="off"
           maxLength={16}
         />
-        {filters?.title.length !== 0 && (
-          <ClearInput field="title" toRight="120px" />
-        )}
       </label>
     </form>
   );
